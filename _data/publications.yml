@@ -1,5 +1,28 @@
 main:
-
+  - title: "UC-VLM: Consistency-Driven Learning for AI-Generated Image Detection with Vision-Language Large Models"
+    authors: <strong>Lei Tan</strong>, Shuwei Li, Mohan Kankanhalli, Robby T. Tan
+    conference_short: ECCV
+    conference: European Conference on Computer Vision <strong>(ECCV)</strong>, 2026.
+    pdf: https://stone96123.github.io/
+    code: https://stone96123.github.io/
+    image: ./assets/img/ucvlm_eccv26.png
+    
+  - title: "FUSE: Frequency-domain Unification and Spectral Energy Alignment for Multi-modal Object Re-Identification"
+    authors: Xuanhao Qi, Tom H Luan, Yukang Zhang, Jinkai Zheng, Shuwei Li, <strong>Lei Tan</strong>
+    conference_short: ICML
+    conference: International Conference on Machine Learning <strong>(ICML)</strong>, 2026.
+    pdf: https://openreview.net/pdf?id=wVGSzWj21L
+    code: https://stone96123.github.io/
+    image: ./assets/img/fuse_icml26.png
+    
+  - title: "White-Balance First, Adjust Later: Cross-Camera Color Constancy via Vision-Language Evaluation"
+    authors: Shuwei Li, <strong>Lei Tan</strong>, Robby T. Tan
+    conference_short: CVPR
+    conference: Computer Vision and Pattern Recognition Conference <strong>(CVPR)</strong>, 2026.
+    pdf: https://arxiv.org/pdf/2605.19613
+    code: https://github.com/NothingIknow/VLM-CC
+    image: ./assets/img/vlmcc_cvpr26.png
+  
   - title: "Knowing Where to Focus: Attention-Guided Alignment for Text-based Person Search"
     authors: <strong>Lei Tan</strong>, Weihao Li, Pingyang Dai, Jie Chen, Liujuan Cao, Rongrong Ji
     conference_short: IJCV
